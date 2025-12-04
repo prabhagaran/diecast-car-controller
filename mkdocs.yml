@@ -1,0 +1,30 @@
+site_name: Diecast Car Controller Documentation
+site_description: Documentation for the IR-controlled diecast car controller
+site_author: Prabhagaran
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Overview: overview.md
+  - Hardware:
+      - Wiring: hardware/wiring.md
+      - Components: hardware/components.md
+      - PCB: hardware/pcb.md
+  - Firmware:
+      - Architecture: firmware/architecture.md
+      - Code: firmware/code.md
+      - IR Mapping: firmware/ir-mapping.md
+  - Testing:
+      - Calibration: testing/calibration.md
+      - Range & Responsiveness: testing/range.md
+  - Development:
+      - TODO: development/todo.md
+      - Changelog: development/changelog.md
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+extra:
+  repository: https://github.com/yourusername/diecast-car-controller
